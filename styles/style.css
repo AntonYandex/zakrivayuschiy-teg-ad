@@ -333,9 +333,6 @@
     inline-size: 100%;
   }
 
-  .sprint-card {
-  }
-
   .sprint-card__label {
     inset-inline-end: 11px;
   }
